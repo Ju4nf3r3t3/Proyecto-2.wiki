@@ -86,5 +86,29 @@ Accesibilidad: Compatible con lectores de pantalla. Buen contraste y navegación
 Mantenibilidad: Código modular en Python, backend desacoplado del frontend (microfrontend o embebido).
 Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
 
+### Modelado del Dominio
+Cliente: Usuario anónimo que interactúa con el chatbot para plantear su necesidad.
+Conversación: Registro temporal de la interacción del cliente con el chatbot. Contiene las respuestas clave.
+Prompt: Texto estructurado generado automáticamente a partir de las respuestas del cliente.
+Propuesta: Resultado generado por DeepSeek en respuesta al prompt. Incluye caso similar, solución, resultados y cotización.
+DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base para la generación de propuestas.
+
+![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
+
+### Descripción de los componentes del sistema
+| **Componente**                          | **Descripción**  | **Tecnología sugerida** |
+|---------------------|------------------------------|--------------------------|
+| Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Typebot (embebido en HTML), o alternativa ligera como Streamlit si se requiere más control. |
+| Agente Conversacional                              | Define y administra el flujo de conversación con el usuario. Convierte respuestas en un prompt estructurado.| Typebot logic o flujo programado en Python usando LangChain           |
+| Backend API                                        | Recibe los datos de la conversación, arma el prompt, llama a DeepSeek, guarda y devuelve la propuesta. | FastAPI (Python) |
+| Módulo de integración con DeepSeek                 | Cliente API que envía el prompt y documentos para obtener la propuesta generada.| Wrapper en Python, vía HTTP usando httpx o requests.         |
+| Gestor de Documentos                               | Interfaz para que Global MVM cargue y mantenga PDFs históricos de proyectos. | Web admin o carpeta organizada en S3 / Cloud Storage. Para MVP, puede ser estática. |
+| Base de Datos                                      | Almacena las conversaciones, prompts y propuestas generadas. | PostgreSQL (recomendada por su estructura relacional y compatibilidad con Python/ORMs) |
+| Servicio de Almacenamiento de Documentos           | Guarda los PDFs usados para alimentar el modelo de DeepSeek. | Amazon S3, Google Cloud Storage, o incluso disco local si es MVP local. |
+
+### Diagrama de Componentes
+![Diagrama Componentes P2](https://github.com/user-attachments/assets/701bfd55-b635-4fd9-8358-4e48e9630ccb)
+
+
 ### Diseño de interfaces
 [Mockup](https://www.figma.com/proto/Ov1EJxCwfrBkLRpMvlsh0l/Sin-t%C3%ADtulo?page-id=0%3A1&node-id=9-58&p=f&viewport=-1727%2C512%2C0.95&t=a9p8EBS2AAgYno7r-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A58)
