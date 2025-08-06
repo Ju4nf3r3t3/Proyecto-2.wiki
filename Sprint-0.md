@@ -80,17 +80,26 @@ El MVP incluirá las siguientes funcionalidades:
 #### Requisitos No Funcionales:
 
 Seguridad: No se almacena información sensible del usuario. HTTPS obligatorio. API Key segura para DeepSeek.
+
 Escalabilidad: Infraestructura desplegable fácilmente en cloud (ej. Railway, Render o AWS Lambda). Contenedores sugeridos para escalar backend.
+
 Usabilidad: Interfaz limpia y simple, el usuario no debe sentirse que está "llenando un formulario". Conversación amigable y fluida.
+
 Accesibilidad: Compatible con lectores de pantalla. Buen contraste y navegación mediante teclado.
+
 Mantenibilidad: Código modular en Python, backend desacoplado del frontend (microfrontend o embebido).
+
 Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
 
 ### Modelado del Dominio
 Cliente: Usuario anónimo que interactúa con el chatbot para plantear su necesidad.
+
 Conversación: Registro temporal de la interacción del cliente con el chatbot. Contiene las respuestas clave.
+
 Prompt: Texto estructurado generado automáticamente a partir de las respuestas del cliente.
+
 Propuesta: Resultado generado por DeepSeek en respuesta al prompt. Incluye caso similar, solución, resultados y cotización.
+
 DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base para la generación de propuestas.
 
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
