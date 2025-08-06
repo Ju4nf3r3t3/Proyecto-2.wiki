@@ -72,11 +72,11 @@ El MVP incluirá las siguientes funcionalidades:
 
 | **Dimensión**                          | **Valor Estimado**  | **Justificación** |
 |---------------------|------------------------------|--------------------------|
-| Usuarios concurrentes                  | 5-10                | Uso inicial limitado por equipo comercial y pocos clientes simultáneos.|
-| Usuarios únicos por día                | 50                  | En etapa MVP, tráfico bajo.           |
-| Solicitudes al backend por segundo     | <= 2 rps            | Cada conversación genera pocas solicitudes (1-2 consultas principales por usuario).    |
-| Tamaño de PDF promedio                 | 2-5 MB              | Proyectos previos en formato PDF con detalles técnicos.         |
-| Tiempo de respuesta aceptable          | <= 5 segundos       | La generación de propuestas vía DeepSeek puede demorar, pero se espera mantenerlo en tiempo aceptable para no romper la experiencia conversacional.|
+| Usuarios concurrentes                  |         5-10        | Uso inicial limitado por equipo comercial y pocos clientes simultáneos.|
+| Usuarios únicos por día                |          50         | En etapa MVP, tráfico bajo.           |
+| Solicitudes al backend por segundo     |       <= 2 rps      | Cada conversación genera pocas solicitudes (1-2 consultas principales por usuario).    |
+| Tamaño de PDF promedio                 |        2-5 MB       | Proyectos previos en formato PDF con detalles técnicos.         |
+| Tiempo de respuesta aceptable          |    <= 5 segundos    | La generación de propuestas vía DeepSeek puede demorar, pero se espera mantenerlo en tiempo aceptable para no romper la experiencia conversacional.|
 
 #### Requisitos No Funcionales:
 
@@ -93,6 +93,7 @@ Mantenibilidad: Código modular en Python, backend desacoplado del frontend (mic
 Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
 
 ### Modelado del Dominio
+#### Entidades:
 Cliente: Usuario anónimo que interactúa con el chatbot para plantear su necesidad.
 
 Conversación: Registro temporal de la interacción del cliente con el chatbot. Contiene las respuestas clave.
@@ -108,7 +109,7 @@ DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base p
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
 
 ### Descripción de los componentes del sistema
-| **Componente**                          | **Descripción**  | **Tecnología sugerida** |
+| **Componente**                          | **Descripción**  | **Tecnología (aún no definida)** |
 |---------------------|------------------------------|--------------------------|
 | Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Typebot (embebido en HTML), o alternativa ligera como Streamlit si se requiere más control. |
 | Agente Conversacional                              | Define y administra el flujo de conversación con el usuario. Convierte respuestas en un prompt estructurado.| Typebot logic o flujo programado en Python usando LangChain           |
