@@ -1,4 +1,4 @@
-## Determinación de necesidades
+## Determinación de Necesidades
 ### Requisitos Funcionales
 
 Para identificar los requisitos funcionales del sistema, realizamos un proceso de elicitación empleando diversas técnicas, con el objetivo de entender a profundidad el reto planteado por Global MVM:
