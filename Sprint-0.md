@@ -29,3 +29,7 @@ Typebot: Plataforma de diseño de flujos conversacionales con integración a dat
 [Typebot](https://app.typebot.io/onboarding?callbackUrl=https%3A%2F%2Fapp.typebot.io%2Ftypebots%3F)
 
 IBM Watson Assistant: Herramienta robusta para crear asistentes virtuales con procesamiento de lenguaje natural, integración avanzada y despliegue en múltiples canales. Sin embargo, su complejidad, costo y curva de aprendizaje la hacen poco adecuada para un MVP ágil como el que se busca en este reto.
+
+![IBM Watson Assistant](https://github.com/Ju4nf3r3t3/Proyecto-2/blob/main/imagenes/Captura%20de%20pantalla%202025-08-06%20110236.png)
+
+[IBM Watson Assistant](https://www.ibm.com/products/watsonx-assistant)
