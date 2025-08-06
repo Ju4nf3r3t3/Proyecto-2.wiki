@@ -21,5 +21,6 @@ ChatGPT: Permite subir archivos y hacer preguntas sobre ellos mediante IA conver
 
 
 Typebot: Plataforma de diseño de flujos conversacionales con integración a datos externos como Notion, Google Sheets o APIs. Permite formular preguntas y captar información del usuario, pero no tiene capacidades semánticas profundas ni genera propuestas personalizadas a partir de documentos.
+![Typebot]()
 
 IBM Watson Assistant: Herramienta robusta para crear asistentes virtuales con procesamiento de lenguaje natural, integración avanzada y despliegue en múltiples canales. Sin embargo, su complejidad, costo y curva de aprendizaje la hacen poco adecuada para un MVP ágil como el que se busca en este reto.
