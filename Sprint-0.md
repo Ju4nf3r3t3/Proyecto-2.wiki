@@ -33,3 +33,55 @@ IBM Watson Assistant: Herramienta robusta para crear asistentes virtuales con pr
 ![IBM Watson Assistant](https://github.com/Ju4nf3r3t3/Proyecto-2/blob/main/imagenes/Captura%20de%20pantalla%202025-08-06%20110236.png)
 
 [IBM Watson Assistant](https://www.ibm.com/products/watsonx-assistant)
+
+## Diseño de la Arquitectura
+### Alcance
+El MVP incluirá las siguientes funcionalidades:
+
+1. Un chatbot web embebido accesible mediante un link, sin necesidad de login o instalación.
+
+2. Interfaz conversacional con preguntas para identificar:
+
+   - Sector/industria
+
+   - Problema a resolver
+
+   - Tipo de solución esperada
+
+3. Generación automática de un prompt estructurado a partir de las respuestas.
+
+4. Envío del prompt y documentos PDF históricos a la API de DeepSeek para generación de propuestas.
+
+5. Presentación al usuario final de una propuesta personalizada que incluya:
+
+   - Caso similar encontrado
+
+   - Descripción del reto
+
+   - Solución aplicada
+
+   - Resultados
+
+   - Cotización aproximada
+
+6. Acceso de equipo comercial a estas propuestas vía interfaz web.
+
+### Dimensiones del sistema y Requisitos No funcionales
+#### Dimensiones:
+
+| **Dimensión**                          | **Valor Estimado**  | **Justificación** |
+|---------------------|------------------------------|--------------------------|
+| Usuarios concurrentes                  | 5-10                | Uso inicial limitado por equipo comercial y pocos clientes simultáneos.|
+| Usuarios únicos por día                | 50                  | En etapa MVP, tráfico bajo.           |
+| Solicitudes al backend por segundo     | <= 2 rps            | Cada conversación genera pocas solicitudes (1-2 consultas principales por usuario).    |
+| Tamaño de PDF promedio                 | 2-5 MB              | Proyectos previos en formato PDF con detalles técnicos.         |
+| Tiempo de respuesta aceptable          | <= 5 segundos       | La generación de propuestas vía DeepSeek puede demorar, pero se espera mantenerlo en tiempo aceptable para no romper la experiencia conversacional.|
+
+#### Requisitos No Funcionales:
+
+Seguridad: No se almacena información sensible del usuario. HTTPS obligatorio. API Key segura para DeepSeek.
+Escalabilidad: Infraestructura desplegable fácilmente en cloud (ej. Railway, Render o AWS Lambda). Contenedores sugeridos para escalar backend.
+Usabilidad: Interfaz limpia y simple, el usuario no debe sentirse que está "llenando un formulario". Conversación amigable y fluida.
+Accesibilidad: Compatible con lectores de pantalla. Buen contraste y navegación mediante teclado.
+Mantenibilidad: Código modular en Python, backend desacoplado del frontend (microfrontend o embebido).
+Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
