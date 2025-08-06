@@ -1,4 +1,5 @@
 ## Determinación de necesidades
+### Requisitos Funcionales
 
 Para identificar los requisitos funcionales del sistema, realizamos un proceso de elicitación empleando diversas técnicas, con el objetivo de entender a profundidad el reto planteado por Global MVM:
 
@@ -12,7 +13,7 @@ Taller de interpretación del reto: Ejercicio interno para descomponer el reto e
 
 Lectura cruzada en equipo: Cada integrante revisó la presentación del reto para asegurar una comprensión compartida.
 
-## Exploración de antecedentes
+### Exploración de antecedentes
 
 Se identificaron tres soluciones similares que ofrecen funcionalidades relacionadas con el reto planteado por Global MVM, aunque ninguna cumple con todos los requerimientos del proyecto.
 
@@ -102,6 +103,8 @@ Propuesta: Resultado generado por DeepSeek en respuesta al prompt. Incluye caso 
 
 DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base para la generación de propuestas.
 
+#### Diagrama de Clases:
+
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
 
 ### Descripción de los componentes del sistema
@@ -119,5 +122,5 @@ DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base p
 ![Diagrama Componentes P2](https://github.com/user-attachments/assets/701bfd55-b635-4fd9-8358-4e48e9630ccb)
 
 
-### Diseño de interfaces
+## Diseño de Interfaces
 [Mockup](https://www.figma.com/proto/Ov1EJxCwfrBkLRpMvlsh0l/Sin-t%C3%ADtulo?page-id=0%3A1&node-id=9-58&p=f&viewport=-1727%2C512%2C0.95&t=a9p8EBS2AAgYno7r-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A58)
