@@ -18,7 +18,9 @@ Se identificaron tres soluciones similares que ofrecen funcionalidades relaciona
 
 ChatGPT: Permite subir archivos y hacer preguntas sobre ellos mediante IA conversacional.
 
+![ChatGPT](https://github.com/Ju4nf3r3t3/Proyecto-2/blob/main/imagenes/Captura%20de%20pantalla%202025-08-06%20111439.png)
 
+[ChatGPT](https://chatgpt.com)
 
 Typebot: Plataforma de diseño de flujos conversacionales con integración a datos externos como Notion, Google Sheets o APIs. Permite formular preguntas y captar información del usuario, pero no tiene capacidades semánticas profundas ni genera propuestas personalizadas a partir de documentos.
 
