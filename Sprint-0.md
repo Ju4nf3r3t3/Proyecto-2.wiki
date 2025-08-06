@@ -1,4 +1,4 @@
-### Determinación de necesidades
+## Determinación de necesidades
 
 Para identificar los requisitos funcionales del sistema, realizamos un proceso de elicitación empleando diversas técnicas, con el objetivo de entender a profundidad el reto planteado por Global MVM:
 
@@ -12,7 +12,7 @@ Taller de interpretación del reto: Ejercicio interno para descomponer el reto e
 
 Lectura cruzada en equipo: Cada integrante revisó la presentación del reto para asegurar una comprensión compartida.
 
-### Exploración de antecedentes
+## Exploración de antecedentes
 
 Se identificaron tres soluciones similares que ofrecen funcionalidades relacionadas con el reto planteado por Global MVM, aunque ninguna cumple con todos los requerimientos del proyecto.
 
