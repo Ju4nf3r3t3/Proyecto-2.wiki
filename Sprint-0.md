@@ -13,7 +13,7 @@ Taller de interpretación del reto: Ejercicio interno para descomponer el reto e
 
 Lectura cruzada en equipo: Cada integrante revisó la presentación del reto para asegurar una comprensión compartida.
 
-### Exploración de antecedentes
+### Exploración de Antecedentes
 
 Se identificaron tres soluciones similares que ofrecen funcionalidades relacionadas con el reto planteado por Global MVM, aunque ninguna cumple con todos los requerimientos del proyecto.
 
@@ -67,7 +67,7 @@ El MVP incluirá las siguientes funcionalidades:
 
 6. Acceso de equipo comercial a estas propuestas vía interfaz web.
 
-### Dimensiones del sistema y Requisitos No funcionales
+### Dimensiones del Sistema y Requisitos No funcionales
 #### Dimensiones:
 
 | **Dimensión**                          | **Valor Estimado**  | **Justificación** |
