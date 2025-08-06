@@ -85,3 +85,6 @@ Usabilidad: Interfaz limpia y simple, el usuario no debe sentirse que está "lle
 Accesibilidad: Compatible con lectores de pantalla. Buen contraste y navegación mediante teclado.
 Mantenibilidad: Código modular en Python, backend desacoplado del frontend (microfrontend o embebido).
 Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
+
+### Diseño de interfaces
+[Mockup](https://www.figma.com/proto/Ov1EJxCwfrBkLRpMvlsh0l/Sin-t%C3%ADtulo?page-id=0%3A1&node-id=9-58&p=f&viewport=-1727%2C512%2C0.95&t=a9p8EBS2AAgYno7r-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A58)
