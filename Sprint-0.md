@@ -1,4 +1,4 @@
-# Sprint 0 – Definición del Producto
+# Generalidades del Proyecto
 
 ## Descripción del problema y su solución software
 
