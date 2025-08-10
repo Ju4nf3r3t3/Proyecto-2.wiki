@@ -109,7 +109,7 @@ DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base p
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
 
 ### Descripción de los componentes del sistema
-| **Componente**                          | **Descripción**  | **Tecnología ** |
+| **Componente**                          | **Descripción**  | **Tecnología** |
 |---------------------|------------------------------|--------------------------|
 | Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Streamlit |
 | Agente Conversacional                              | Define y administra el flujo de conversación con el usuario. Convierte respuestas en un prompt estructurado.| Flujo programado en Python usando LangChain           |
