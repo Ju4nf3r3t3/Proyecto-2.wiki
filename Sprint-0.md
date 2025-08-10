@@ -81,8 +81,8 @@ Todo el proceso estará integrado en la web y permitirá a Global MVM automatiza
 | **Agente conversacional** | Chatbot guiado que interpreta respuestas del usuario y da soluciones.  |
 
 
-## Determinación de Necesidades
-### Requisitos Funcionales
+# Determinación de Necesidades
+## Requisitos Funcionales
 
 Para identificar los requisitos funcionales del sistema, realizamos un proceso de elicitación empleando diversas técnicas, con el objetivo de entender a profundidad el reto planteado por Global MVM:
 
@@ -96,7 +96,7 @@ Taller de interpretación del reto: Ejercicio interno para descomponer el reto e
 
 Lectura cruzada en equipo: Cada integrante revisó la presentación del reto para asegurar una comprensión compartida.
 
-### Exploración de Antecedentes
+## Exploración de Antecedentes
 
 Se identificaron tres soluciones similares que ofrecen funcionalidades relacionadas con el reto planteado por Global MVM, aunque ninguna cumple con todos los requerimientos del proyecto.
 
@@ -118,8 +118,8 @@ IBM Watson Assistant: Herramienta robusta para crear asistentes virtuales con pr
 
 [IBM Watson Assistant](https://www.ibm.com/products/watsonx-assistant)
 
-## Diseño de la Arquitectura
-### Alcance
+# Diseño de la Arquitectura
+## Alcance
 El MVP incluirá las siguientes funcionalidades:
 
 1. Un chatbot web embebido accesible mediante un link, sin necesidad de login o instalación.
@@ -150,8 +150,8 @@ El MVP incluirá las siguientes funcionalidades:
 
 6. Acceso de equipo comercial a estas propuestas vía interfaz web.
 
-### Dimensiones del Sistema y Requisitos No funcionales
-#### Dimensiones:
+## Dimensiones del Sistema y Requisitos No funcionales
+### Dimensiones:
 
 | **Dimensión**                          | **Valor Estimado**  | **Justificación** |
 |---------------------|------------------------------|--------------------------|
@@ -161,7 +161,7 @@ El MVP incluirá las siguientes funcionalidades:
 | Tamaño de PDF promedio                 |        2-5 MB       | Proyectos previos en formato PDF con detalles técnicos.         |
 | Tiempo de respuesta aceptable          |    <= 5 segundos    | La generación de propuestas vía DeepSeek puede demorar, pero se espera mantenerlo en tiempo aceptable para no romper la experiencia conversacional.|
 
-#### Requisitos No Funcionales:
+### Requisitos No Funcionales:
 
 Seguridad: No se almacena información sensible del usuario. HTTPS obligatorio. API Key segura para DeepSeek.
 
@@ -175,8 +175,8 @@ Mantenibilidad: Código modular en Python, backend desacoplado del frontend (mic
 
 Disponibilidad: 99.5% de disponibilidad. No es misión crítica, pero debe estar en línea durante horas laborales.
 
-### Modelado del Dominio
-#### Entidades:
+## Modelado del Dominio
+### Entidades:
 Cliente: Usuario anónimo que interactúa con el chatbot para plantear su necesidad.
 
 Conversación: Registro temporal de la interacción del cliente con el chatbot. Contiene las respuestas clave.
@@ -187,11 +187,11 @@ Propuesta: Resultado generado por DeepSeek en respuesta al prompt. Incluye caso 
 
 DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base para la generación de propuestas.
 
-#### Diagrama de Clases:
+### Diagrama de Clases:
 
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
 
-### Descripción de los componentes del sistema
+## Descripción de los componentes del sistema
 | **Componente**                          | **Descripción**  | **Tecnología** |
 |---------------------|------------------------------|--------------------------|
 | Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Streamlit |
@@ -202,9 +202,9 @@ DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base p
 | Base de Datos                                      | Almacena las conversaciones, prompts y propuestas generadas. | SQLite3 |
 | Servicio de Almacenamiento de Documentos           | Guarda los PDFs usados para alimentar el modelo de DeepSeek. | Amazon S3, Google Cloud Storage, o disco local si es MVP local. |
 
-### Diagrama de Componentes
+## Diagrama de Componentes
 ![Diagrama Componentes P2](https://github.com/user-attachments/assets/701bfd55-b635-4fd9-8358-4e48e9630ccb)
 
 
-## Diseño de Interfaces
+# Diseño de Interfaces
 [Mockup](https://www.figma.com/proto/Ov1EJxCwfrBkLRpMvlsh0l/Sin-t%C3%ADtulo?page-id=0%3A1&node-id=9-58&p=f&viewport=-1727%2C512%2C0.95&t=a9p8EBS2AAgYno7r-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A58)
