@@ -109,15 +109,15 @@ DocumentoHistorico: PDF previamente cargado por Global MVM que sirve como base p
 ![Diagrama Clases P2](https://github.com/user-attachments/assets/7594d20b-4253-4f6a-9229-7e2f91deac33)
 
 ### Descripción de los componentes del sistema
-| **Componente**                          | **Descripción**  | **Tecnología (aún no definida)** |
+| **Componente**                          | **Descripción**  | **Tecnología ** |
 |---------------------|------------------------------|--------------------------|
-| Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Typebot (embebido en HTML), o alternativa ligera como Streamlit si se requiere más control. |
-| Agente Conversacional                              | Define y administra el flujo de conversación con el usuario. Convierte respuestas en un prompt estructurado.| Typebot logic o flujo programado en Python usando LangChain           |
+| Frontend Web                                       | Página que integra el chatbot y muestra la propuesta generada al usuario. | Streamlit |
+| Agente Conversacional                              | Define y administra el flujo de conversación con el usuario. Convierte respuestas en un prompt estructurado.| Flujo programado en Python usando LangChain           |
 | Backend API                                        | Recibe los datos de la conversación, arma el prompt, llama a DeepSeek, guarda y devuelve la propuesta. | FastAPI (Python) |
 | Módulo de integración con DeepSeek                 | Cliente API que envía el prompt y documentos para obtener la propuesta generada.| Wrapper en Python, vía HTTP usando httpx o requests.         |
 | Gestor de Documentos                               | Interfaz para que Global MVM cargue y mantenga PDFs históricos de proyectos. | Web admin o carpeta organizada en S3 / Cloud Storage. Para MVP, puede ser estática. |
-| Base de Datos                                      | Almacena las conversaciones, prompts y propuestas generadas. | PostgreSQL (recomendada por su estructura relacional y compatibilidad con Python/ORMs) |
-| Servicio de Almacenamiento de Documentos           | Guarda los PDFs usados para alimentar el modelo de DeepSeek. | Amazon S3, Google Cloud Storage, o incluso disco local si es MVP local. |
+| Base de Datos                                      | Almacena las conversaciones, prompts y propuestas generadas. | SQLite3 |
+| Servicio de Almacenamiento de Documentos           | Guarda los PDFs usados para alimentar el modelo de DeepSeek. | Amazon S3, Google Cloud Storage, o disco local si es MVP local. |
 
 ### Diagrama de Componentes
 ![Diagrama Componentes P2](https://github.com/user-attachments/assets/701bfd55-b635-4fd9-8358-4e48e9630ccb)
