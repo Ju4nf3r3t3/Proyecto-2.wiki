@@ -36,6 +36,11 @@ Convertirnos en la solución líder de precalificación comercial integrada a en
 - Directores comerciales y de TI.
 - Equipos de ventas B2B con alto volumen de leads.
 
+### Competencia:
+- Bots genéricos en Teams.
+- Chatbots externos.
+- Soluciones internas.
+
 ### Objetivos:
 
 #### Corto plazo (3-6 meses):
@@ -77,8 +82,18 @@ Equipos comerciales que buscan eficiencia sin cambiar de entorno de colaboració
 Directores comerciales y de TI en empresas B2B.
 Organizaciones medianas y grandes con fuerte presencia en Microsoft 365.
 
-### Competencia:
-Bots genéricos en Teams (poca personalización).
+### Análisis de competencia:
+#### Bots genéricos en Teams
+- Fortaleza: disponibles en el ecosistema Microsoft.
+- Debilidad: poca personalización, no orientados a ventas B2B.
+
+#### Plataformas externas
+- Fortaleza: soluciones probadas con integración CRM.
+- Debilidad: requieren salir de Teams, generan fricción.
+
+#### Soluciones internas
+- Fortaleza: personalización total.
+- Debilidad: alto costo y mantenimiento.
 
 ## 4. Producto o Servicio:
 
@@ -110,6 +125,22 @@ Automatización de la primera interacción comercial, reduciendo tiempos y asegu
 - Primera versión del plan de negocios subida a la wiki.
 
 ### Recursos necesarios:
+#### Recursos Humanos
+- Equipo actual: arquitecto, programador, Scrum Master, tester, diseñador.
+- Refuerzos:
+   - Especialista en Microsoft Graph API y Copilot Studio.
+   - Comercial para gestión de pilotos con clientes.
+
+#### Recursos Técnicos
+- Licencias Microsoft 365 Business.
+- Acceso a Copilot Studio y herramientas de desarrollo en Teams.
+- Servidor en la nube.
+- Base de datos SQL para registros.
+
+#### Recursos Financieros
+- Licencias y suscripciones Microsoft.
+- Infraestructura en la nube.
+- Marketing y adquisición de clientes.
 
 ## 6. Casos de Prueba:
 Cada caso de prueba está asociado a su Historia de Usuario en el backlog.  
