@@ -13,7 +13,7 @@ Optimizar la interacción comercial inicial directamente en los canales de traba
 
 Convertirnos en la solución líder de precalificación comercial integrada a entornos colaborativos empresariales como Microsoft Teams.
 
-#### Propuesta de valor:
+#### Propuesta de valor
 - Respuesta inmediata a clientes.  
 - Filtrado y clasificación de leads para equipos comerciales.  
 - Personalización en la interacción mediante IA.
@@ -25,11 +25,28 @@ Convertirnos en la solución líder de precalificación comercial integrada a en
 - Vladlen Shatunov – Tester
 - Carlos Diaz - Diseñador de Producto
 
+### Productos / Servicios:
+- Chatbot conversacional en Microsoft Teams: interactúa con clientes en su canal de trabajo.
+- Precalificación de leads automatizada: preguntas clave para identificar necesidades.
+- Generación de propuestas iniciales con Copilot: usando información histórica y la integración de Microsoft 365.
+- Soporte al equipo comercial: acceso a las propuestas generadas desde Teams.
+
+### Mercado Objetivo:
+- Empresas medianas y grandes que usan Microsoft 365.
+- Directores comerciales y de TI.
+- Equipos de ventas B2B con alto volumen de leads.
+
 ### Objetivos:
 
-#### Corto plazo:
+#### Corto plazo (3-6 meses):
+- Desplegar el MVP en Microsoft Teams.
+- Validar con clientes piloto.
+- Obtener métricas de adopción y satisfacción.
 
-#### Largo plazo:
+#### Largo plazo (2-3 años):
+- Ser la solución líder en Microsoft 365.
+- Integración con CRMs.
+- Escalar a otros entornos.
 
 
 ## 2. Descripción del Negocio:
