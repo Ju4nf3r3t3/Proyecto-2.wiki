@@ -25,30 +25,33 @@
 ## 2. Descripción del Negocio:
 
 ### Historia y antecedentes:
-
+Global MVM identificó que los procesos manuales de negociación no eran escalables. Con la adopción de Microsoft Teams como hub de colaboración, se decidió llevar el chatbot a este entorno, aprovechando Copilot como motor IA nativo.
 
 ### Misión:
-
+Optimizar la interacción comercial inicial directamente en los canales de trabajo de los clientes, con IA integrada y accesible desde Teams.
 
 ### Visión:
-
+Convertirnos en la solución líder de precalificación comercial integrada a entornos colaborativos empresariales como Microsoft Teams
 
 ### Valores:
-
+innovación, transparencia, orientación al cliente, agilidad, calidad
 
 ## 3. Análisis del Mercado:
 
-### Investigación de mercado:
 
+### Investigación de mercado:
+Microsoft Teams ya supera los 320 millones de usuarios activos mensuales (2024). La adopción de Copilot en el ecosistema Microsoft abre una nueva ola de productividad e integración de IA.
 
 ### Segmentación:
-
+Empresas que ya usan Microsoft 365 y Teams como plataforma principal de trabajo.
+Equipos comerciales que buscan eficiencia sin cambiar de entorno de colaboración.
 
 ### Clientes objetivo:
-
+Directores comerciales y de TI en empresas B2B.
+Organizaciones medianas y grandes con fuerte presencia en Microsoft 365.
 
 ### Competencia:
-
+Bots genéricos en Teams (poca personalización).
 
 ## 4. Producto o Servicio:
 
