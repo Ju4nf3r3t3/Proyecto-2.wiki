@@ -1,7 +1,7 @@
 ## 1. Resumen Ejecutivo
 
 ### Descripción del negocio:
-#### Historia y Antecedentes
+#### Historia
 
 Global MVM identificó que los procesos manuales de negociación no eran escalables. Con la adopción de Microsoft Teams como hub de colaboración, se decidió llevar el chatbot a este entorno, aprovechando Copilot como motor IA nativo.
 
@@ -13,17 +13,17 @@ Optimizar la interacción comercial inicial directamente en los canales de traba
 
 Convertirnos en la solución líder de precalificación comercial integrada a entornos colaborativos empresariales como Microsoft Teams.
 
+#### Propuesta de valor:
+- Respuesta inmediata a clientes.  
+- Filtrado y clasificación de leads para equipos comerciales.  
+- Personalización en la interacción mediante IA.
+
 ### Fundadores / Equipo de Gestión:
 - Juan Castellanos – Arquitecto
 - Luis Moreno – Programador  
 - Juan Romero – Scrum Master  
 - Vladlen Shatunov – Tester
 - Carlos Diaz - Diseñador de Producto
-
-### Propuesta de valor:
-- Respuesta inmediata a clientes.  
-- Filtrado y clasificación de leads para equipos comerciales.  
-- Personalización en la interacción mediante IA.
 
 ### Objetivos:
 
