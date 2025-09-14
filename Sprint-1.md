@@ -143,19 +143,60 @@ Automatización de la primera interacción comercial, reduciendo tiempos y asegu
 - Marketing y adquisición de clientes.
 
 ## 6. Casos de Prueba:
-Cada caso de prueba está asociado a su Historia de Usuario en el backlog.  
-A continuación se presenta un ejemplo con la **HU1**.
 
-### HU1 - Acceso al chatbot desde un enlace:
+### CU1 – Mensaje de bienvenida del chatbot
+**Relacionado con:** HU3  
+**Actores:** Usuario (cliente), Chatbot  
+**Precondiciones:** El usuario abre el chatbot desde Teams o enlace.  
+**Flujo principal:**  
+1. El usuario inicia la interacción.  
+2. El chatbot despliega un mensaje de bienvenida.  
+3. Se presenta una breve explicación del propósito y las opciones disponibles.   
 
-**Descripción:**  
-Como cliente, quiero acceder al chatbot desde un link para no tener que instalar aplicaciones.
 
-**Criterios de aceptación:**  
-- El usuario puede ingresar al sistema desde un navegador sin necesidad de instalación.  
-- El enlace funciona en dispositivos móviles y de escritorio.  
-- El chatbot se carga correctamente al acceder.  
+### CU2 – Consentimiento informado de uso de datos
+**Relacionado con:** HU4  
+**Actores:** Usuario, Chatbot  
+**Precondiciones:** El chatbot ha saludado y va a empezar la precalificación.  
+**Flujo principal:**  
+1. El chatbot solicita al usuario aceptar el consentimiento de uso de datos.  
+2. El usuario acepta o rechaza.  
+3. Si acepta, el flujo continúa.  
+**Postcondición:** El sistema guarda la aceptación en la BD.  
+**Excepciones:** Si el usuario rechaza → finalizar la conversación con mensaje de cierre.  
 
+
+### CU3 – Descripción del problema
+**Relacionado con:** HU6  
+**Actores:** Usuario, Chatbot  
+**Precondiciones:** El usuario aceptó el consentimiento.  
+**Flujo principal:**  
+1. El chatbot pide describir brevemente el problema o necesidad.  
+2. El usuario escribe una descripción libre.  
+3. El sistema guarda la información.  
+**Postcondición:** El lead contiene campo de descripción para posterior análisis.  
+
+
+### CU4 – Generación y consulta a la API de Copilot
+**Relacionado con:** HU9, HU10  
+**Actores:** Chatbot, API Copilot
+**Flujo principal:**  
+1. El chatbot construye un prompt a partir de las respuestas del usuario.  
+2. Se envía la consulta a la API de Copilot.  
+3. Copilot devuelve una propuesta inicial de solución.  
+**Postcondición:** El resultado queda disponible para mostrar al usuario o comercial.  
+**Excepciones:** Fallo de conexión → mostrar mensaje de error y opción de reintentar.  
+
+
+### CU5 – Generación y presentación de propuesta
+**Relacionado con:** HU12, HU13, HU14  
+**Actores:** Chatbot, Usuario, Equipo comercial  
+**Flujo principal:**  
+1. El bot genera una cotización estimada.  
+2. Muestra la propuesta al usuario en el chat.  
+3. El usuario puede descargarla en PDF.  
+**Postcondición:** El documento queda en poder del cliente y registrado.  
+**Excepciones:** Error en generación → mostrar fallback de “nuestro equipo lo contactará”.  
 
 ## 7. Calidad del Software:
 
