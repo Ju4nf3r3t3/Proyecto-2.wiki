@@ -168,3 +168,11 @@ Como cliente, quiero acceder al chatbot desde un link para no tener que instalar
 ### Estrategia de ramas:
 
 ## 8. Evidencias del Sprint 1:
+![WhatsApp Image 2025-09-13 at 11 47 22 PM](https://github.com/user-attachments/assets/226d1ce4-7f1a-4c07-b289-06dbb157ee06)
+![WhatsApp Image 2025-09-13 at 11 47 22 PM (1)](https://github.com/user-attachments/assets/55854647-f79e-43ba-bd0d-6d7b5a3e70ea)
+![WhatsApp Image 2025-09-13 at 11 47 22 PM (2)](https://github.com/user-attachments/assets/981d6158-8b1e-4dbc-8be5-b45c94cfbea6)
+![WhatsApp Image 2025-09-13 at 11 47 22 PM (3)](https://github.com/user-attachments/assets/2668a10c-7314-438a-b043-f7d2e4276a68)
+![WhatsApp Image 2025-09-13 at 11 47 22 PM (4)](https://github.com/user-attachments/assets/f7788816-1b28-48a8-8289-3d09bfc11382)
+![WhatsApp Image 2025-09-13 at 11 47 23 PM](https://github.com/user-attachments/assets/d0f2a94c-b193-4ee8-85b9-08c3f410ac55)
+![WhatsApp Image 2025-09-13 at 11 49 11 PM](https://github.com/user-attachments/assets/94f94908-00d9-4ec1-9cc2-12ca8f775dfc)
+
