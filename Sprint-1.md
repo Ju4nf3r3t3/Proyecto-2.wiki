@@ -180,6 +180,7 @@ Automatización de la primera interacción comercial, reduciendo tiempos y asegu
 ### CU4 – Generación y consulta a la API de Copilot
 **Relacionado con:** HU9, HU10  
 **Actores:** Chatbot, API Copilot
+
 **Flujo principal:**  
 1. El chatbot construye un prompt a partir de las respuestas del usuario.  
 2. Se envía la consulta a la API de Copilot.  
