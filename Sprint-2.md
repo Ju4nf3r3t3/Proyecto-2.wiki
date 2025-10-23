@@ -183,3 +183,122 @@ El proyecto es **viable**, alcanza el punto de equilibrio en el mes 8 y presenta
 >Enfoque realista para un MVP universitario con recursos limitados.
 
 ***
+## **Protocolo de Pruebas de Usabilidad – GlobalBot v2 (Microsoft Teams)**
+
+### **Objetivo general**
+Evaluar la experiencia de uso del **GlobalBot v2**, un chatbot integrado en **Microsoft Teams** que automatiza la precalificación comercial para Global MVM.  
+Se busca validar la comprensión del flujo conversacional definido en `declarativeAgent_0.json`, la claridad de los mensajes, y la facilidad de completar una sesión sin intervención humana.
+
+---
+
+### **Objetivos específicos**
+1. Analizar la comprensión del flujo de conversación generado por el bot a partir de las preguntas configuradas en `declarativeAgent_0.json`.  
+2. Medir el tiempo promedio que tarda un usuario en completar el flujo completo de precalificación.  
+3. Evaluar la claridad y relevancia de las respuestas generadas por el bot.  
+4. Identificar problemas de navegación, errores o falta de contexto durante la conversación.  
+5. Medir la satisfacción y percepción de utilidad por parte de los usuarios comerciales.
+
+---
+
+### **Usuarios participantes**
+| **Rol** | **Cantidad** | **Perfil** |
+| -------- | ------------- | ----------- |
+| Asesores comerciales | 3 | Personal de ventas que usa Microsoft Teams a diario. |
+| Director de ventas | 2 | Responsable de monitorear propuestas generadas. |
+| Técnico TI | 1 | Encargado de soporte y configuración en el entorno Teams. |
+
+**Total:** 6 usuarios.
+
+---
+
+### **Escenario de prueba**
+> “Un cliente potencial se comunica a través de Microsoft Teams solicitando información sobre productos de seguros empresariales.  
+> El asesor utiliza GlobalBot v2 para registrar los datos del cliente, generar una propuesta automática y validar su envío.”
+
+---
+
+### **Flujo conversacional a evaluar**
+Basado en el archivo `declarativeAgent_0.json`, el flujo típico es:
+
+1. **Inicio de sesión / bienvenida** → “¡Hola! Soy GlobalBot, ¿puedo ayudarte con una cotización o precalificación?”  
+2. **Captura de datos básicos** → nombre, empresa, correo electrónico y tipo de servicio requerido.  
+3. **Identificación de necesidad** → selección del tipo de seguro o producto de interés.  
+4. **Rango de presupuesto** → ingreso manual o selección de rango.  
+5. **Generación automática de propuesta** → invocación de la API definida en `aiplugin_0.json`.  
+6. **Confirmación / agradecimiento** → mensaje de cierre y opción de feedback.
+
+---
+
+### **Tareas específicas**
+| **Tarea** | **Descripción** | **Objetivo** |
+| ---------- | ---------------- | ------------- |
+| T1 | Iniciar conversación con GlobalBot desde el panel de Teams. | Evaluar accesibilidad y carga del bot. |
+| T2 | Responder las preguntas iniciales (nombre, empresa, correo). | Validar comprensión y formato de entrada. |
+| T3 | Indicar el tipo de seguro o producto solicitado. | Medir claridad del menú conversacional. |
+| T4 | Ingresar rango de presupuesto o necesidad. | Evaluar manejo de entradas numéricas o textuales. |
+| T5 | Esperar la generación de propuesta IA (API DeepSeek). | Medir tiempo de respuesta y relevancia del resultado. |
+| T6 | Proporcionar retroalimentación sobre la experiencia. | Analizar nivel de satisfacción. |
+
+---
+
+### **Hipótesis**
+- **H1:** El 90 % de los usuarios completará la conversación sin errores.  
+- **H2:** El flujo conversacional será entendido por al menos el 85 % de los usuarios.  
+- **H3:** El tiempo promedio para completar el flujo será inferior a **3 minutos**.  
+- **H4:** El 80 % de los usuarios calificará la experiencia como “satisfactoria” o “muy satisfactoria”.
+
+---
+
+### **Preguntas de investigación**
+1. ¿Los usuarios comprenden fácilmente las instrucciones del bot?  
+2. ¿El flujo predefinido cubre correctamente las necesidades comerciales reales?  
+3. ¿Las respuestas del bot resultan claras, precisas y contextuales?  
+4. ¿El diseño visual (íconos, estructura de Teams) favorece la interacción?  
+5. ¿El usuario confiaría en usar el bot sin supervisión técnica?
+
+---
+
+### **Criterios de evaluación**
+| **Criterio** | **Indicador** | **Meta esperada** |
+| ------------- | -------------- | ----------------- |
+| Éxito en la tarea | % de usuarios que completan el flujo | ≥ 85 % |
+| Tiempo promedio por sesión | Segundos | ≤ 180 s |
+| Tasa de error | Promedio de bloqueos o repeticiones | ≤ 2 |
+| Claridad del lenguaje | Evaluación subjetiva | ≥ 4/5 |
+| Satisfacción global | Encuesta tipo Likert | ≥ 4/5 |
+
+---
+
+### **Instrumentos y herramientas**
+- Grabación de pantalla y audio (con consentimiento).  
+- Formularios Google para encuestas post-sesión.  
+- Registro automático de logs del bot en Microsoft Teams.  
+- Cronómetro digital para medir tiempos.  
+- Observador técnico para anotar errores de comprensión o latencia.
+
+---
+
+### **Procedimiento**
+1. **Inicio (5 min):** Introducción al propósito de la prueba.  
+2. **Interacción (15 min):** Cada usuario realiza las tareas con su cuenta de Teams.  
+3. **Encuesta post-prueba (5 min):** Cuestionario de satisfacción y comentarios.  
+4. **Consolidación (posterior):** Análisis de métricas y retroalimentación.
+
+---
+
+### **Resultados esperados**
+- Flujo conversacional intuitivo y comprensible.  
+- Tasa de éxito superior al 85 %.  
+- Menos de 2 errores promedio por usuario.  
+- Retroalimentación positiva sobre velocidad y claridad.  
+- Identificación de mejoras en lenguaje, tiempo de respuesta o visualización del PDF generado.
+
+---
+
+### **Conclusión**
+El protocolo permitirá evaluar el desempeño real del **GlobalBot v2** dentro del entorno **Microsoft Teams**, validando tanto la experiencia de usuario como la eficacia del flujo IA definido en los archivos `manifest.json` y `declarativeAgent_0.json`.  
+Los resultados se utilizarán para optimizar el flujo conversacional, mejorar los prompts de IA y preparar la ejecución formal de pruebas en el **Sprint 3**.
+
+---
+
+_Referencia: Documento Maestro Sprint 2 – MVP Versión 2 (Proyecto Integrador 2, Universidad EAFIT)_
