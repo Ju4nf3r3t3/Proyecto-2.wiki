@@ -301,4 +301,38 @@ Los resultados se utilizarán para optimizar el flujo conversacional, mejorar lo
 
 ---
 
-_Referencia: Documento Maestro Sprint 2 – MVP Versión 2 (Proyecto Integrador 2, Universidad EAFIT)_
+## **Pruebas Automáticas de Software – GlobalBot v2**
+
+### **Objetivo**
+Garantizar la calidad funcional, la estabilidad y el correcto desempeño del chatbot **GlobalBot v2** dentro de **Microsoft Teams**, verificando que cada componente cumpla los criterios de aceptación definidos en el backlog y que el flujo conversacional no presente errores en producción.
+
+---
+
+### **Estrategia general de pruebas**
+El enfoque combina **pruebas unitarias, de integración y end-to-end (E2E)** aplicadas sobre los módulos y flujos declarativos del bot.  
+Se utilizan herramientas compatibles con bots de Microsoft (como **Jest**, **Bot Framework Emulator**, y **Postman/Newman** para API testing).
+
+---
+
+### **Cobertura de funcionalidades**
+
+| **Funcionalidad probada** | **Tipo de prueba** | **Justificación** |
+| -------------------------- | ------------------ | ----------------- |
+| Inicio de conversación y mensaje de bienvenida | **Unitarias** | Validar que el bot responda correctamente al primer mensaje y cargue el flujo desde `declarativeAgent_0.json`. |
+| Captura de datos de cliente (nombre, empresa, correo) | **Unitarias / Integración** | Comprobar que el almacenamiento temporal de datos funcione sin errores de formato. |
+| Selección de tipo de servicio (seguro, energía, etc.) | **Unitarias / Escenarios** | Garantizar que las opciones de menú coincidan con la configuración declarativa del bot. |
+| Comunicación con la API de IA (archivo `aiplugin_0.json`) | **Integración** | Validar respuesta exitosa de la API (código 200) y contenido JSON correcto. |
+| Generación automática de propuesta PDF | **E2E / Performance** | Verificar que se genere y devuelva el archivo correctamente en menos de 5 segundos. |
+| Retroalimentación del usuario (“¿Te resultó útil?”) | **Unitarias / Propiedades** | Asegurar que el bot almacene la respuesta y la interprete adecuadamente. |
+| Respuesta ante errores o entradas no válidas | **Escenarios** | Comprobar tolerancia del bot ante texto libre o información incompleta. |
+| Persistencia y cierre de sesión en Teams | **Integración / E2E** | Validar que el estado de conversación se mantenga y cierre correctamente. |
+
+---
+
+### **Configuración de entorno**
+- **Framework:** [Bot Framework SDK for Node.js](https://learn.microsoft.com/en-us/azure/bot-service/)  
+- **Testing framework:** Jest + Supertest (para endpoints y lógica)  
+- **Simulador:** Bot Framework Emulator (para pruebas locales)  
+- **Integración continua:** GitHub Actions con workflow de test automático (`.github/workflows/test.yml`)  
+
+---
