@@ -110,6 +110,7 @@ Tras unos segundos, recibirás un resumen con:
 
 #### Paso 6: Confirmación y retroalimentación
 Finalmente, el bot te pedirá una calificación de la experiencia con opciones como:
+
 ⭐ Muy satisfactoria | 🙂 Satisfactoria | 😐 Regular | 😕 Insatisfactoria
 
 También puedes dejar un comentario libre para el equipo de Global MVM.
