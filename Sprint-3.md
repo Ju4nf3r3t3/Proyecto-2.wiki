@@ -163,7 +163,165 @@ Bot: ¿Te resultó útil esta experiencia?
 ---
 
 ##  Plan de Negocios
-.
+
+
+
+## 1. Público Objetivo
+
+### Dirigido a
+- Empresas medianas y grandes.
+- Equipos comerciales B2B.
+- Organizaciones que usan Microsoft 365 y Teams.
+
+### Perfil del cliente
+- Gerentes comerciales.
+- Líderes de ventas.
+- Departamentos de TI.
+
+
+
+## 2. Propuesta de Valor
+
+### Mensaje central
+"Tu primer filtro comercial integrado directamente en Teams."
+
+### Beneficios
+- Atención inmediata a prospectos.
+- Precalificación automática mediante IA.
+- Reducción de tiempos en elaboración de propuestas.
+- Operación sin abandonar Microsoft Teams.
+
+
+
+## 3. Estrategia de Marketing
+
+### Objetivo
+Posicionar el producto y captar los primeros clientes piloto.
+
+### Estrategias
+- Campañas B2B en LinkedIn.
+- Envíos segmentados de correo.
+- Webinars y demostraciones.
+- Pruebas piloto gratuitas.
+- Alianzas con partners de Microsoft.
+- Publicaciones de contenido sobre IA aplicada a ventas.
+
+
+
+## 4. Estrategia de Ventas
+
+### Modelo de negocio
+Software como Servicio (SaaS).
+
+### Planes de suscripción
+
+| Plan | Precio mensual | Descripción |
+|------|----------------|-------------|
+| Básico | 250.000 COP | Flujos estándar, integración en Teams, generación básica de propuestas |
+| Empresarial | 600.000 COP | Personalización avanzada, reportes, soporte prioritario, integraciones adicionales |
+
+### Proceso comercial
+1. Captación por campañas o referidos.
+2. Demostración personalizada.
+3. Prueba piloto gratuita (1 mes).
+4. Conversión al plan de pago.
+
+
+
+## 5. Presupuesto Pre-Operación
+
+Costos proyectados para la fase de desarrollo y validación del MVP.
+
+| Rubro | Total (COP) |
+|-------|-------------|
+| Personal simbólico | 4.000.000 |
+| Equipos y hosting | 3.500.000 |
+| Software y APIs | 1.000.000 |
+| Materiales y diseño | 500.000 |
+| Servicios técnicos | 1.000.000 |
+| Validaciones y pruebas | 500.000 |
+| Total general | 10.500.000 |
+
+Notas:  
+- Las licencias Microsoft no se incluyen porque la organización las provee.  
+- El personal se considera simbólico por tratarse de un proyecto académico.
+
+
+
+## 6. Costos de Operación
+
+### Costos fijos mensuales
+- Hosting y mantenimiento: 150.000  
+- Dominio web: 50.000  
+- Soporte técnico: 200.000  
+- Marketing digital: 250.000  
+
+Total fijo mensual: 650.000 COP
+
+### Costos variables por cliente
+- Personalización y soporte: 80.000  
+- Consumo de API de IA: 70.000  
+- Documentación y entrega: 30.000  
+
+Total variable por cliente: 180.000 COP
+
+
+
+## 7. Proyección Financiera (Año 1)
+
+| Mes | Clientes estimados | Ingresos (COP) | Egresos (COP) | Balance (COP) |
+|-----|--------------------|----------------|----------------|----------------|
+| 1 | 1 (piloto) | 0 | 650.000 | -650.000 |
+| 2 | 2 | 500.000 | 1.010.000 | -510.000 |
+| 3 | 3 | 750.000 | 1.190.000 | -440.000 |
+| 4 | 4 | 1.000.000 | 1.370.000 | -370.000 |
+| 5 | 5 | 1.250.000 | 1.550.000 | -300.000 |
+| 6 | 6 | 1.500.000 | 1.730.000 | -230.000 |
+| 7 | 8 | 2.000.000 | 2.090.000 | -90.000 |
+| 8 | 10 | 2.500.000 | 2.450.000 | 50.000 |
+| 9 | 12 | 3.000.000 | 2.810.000 | 190.000 |
+| 10 | 15 | 3.750.000 | 3.170.000 | 580.000 |
+| 11 | 18 | 4.500.000 | 3.530.000 | 970.000 |
+| 12 | 20 | 5.000.000 | 3.890.000 | 1.110.000 |
+
+Punto de equilibrio: mes 8  
+Resultado estimado del primer año: 260.000 COP
+
+
+
+## 8. Necesidades de Financiamiento
+
+### Monto total requerido
+3.000.000 COP
+
+### Distribución
+- Integración con API de IA: 1.000.000  
+- Hosting y despliegue inicial: 500.000  
+- Marketing inicial: 800.000  
+- Validaciones y pruebas piloto: 700.000  
+
+
+
+## 9. Conclusión
+
+- El proyecto es viable y sostenible.  
+- El punto de equilibrio se alcanza en el mes 8 con 10 clientes activos.  
+- El modelo SaaS permite escalar con bajos costos fijos.  
+- La integración con Teams facilita la adopción por parte de los equipos comerciales.
+
+
+### Diferencias entre Plan Básico y Plan Empresarial
+
+| Característica | Plan Básico | Plan Empresarial |
+|----------------|-------------|------------------|
+| Integración con Teams | Sí | Sí |
+| Flujos conversacionales | Predefinidos | Personalizables |
+| Propuestas generadas | Plantilla estándar | Personalización avanzada |
+| Soporte | Correo (48-72h) | Prioritario |
+| Reportes | No | Sí |
+| Integraciones con CRM | No | Sí (bajo solicitud) |
+
+
 
 ---
 
